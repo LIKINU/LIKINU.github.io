@@ -376,8 +376,8 @@
 
       '<section class="section alt" id="github">' +
         '<div class="wrap">' +
-          secHead("04", "sec.github.label", "开源仓库 / GITHUB") +
-          '<h2 class="sec-h reveal" data-edit="sec.github.h">' + tx("sec.github.h", "GitHub 上的四个仓库") + '</h2>' +
+          secHead("04", "sec.github.label", "GITHUB") +
+          '<h2 class="sec-h reveal" data-edit="sec.github.h">' + tx("sec.github.h", "自研 Marketing Skills") + '</h2>' +
           '<p class="sec-sub reveal" data-edit="sec.github.sub">' + tx("sec.github.sub", GH.lead || "") + '</p>' +
           '<div class="gh-grid">' + ghCards + '</div>' +
         '</div>' +
